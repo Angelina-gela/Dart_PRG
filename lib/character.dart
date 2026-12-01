@@ -26,8 +26,8 @@ abstract class Character {
     return '[${'█' * filled}${'░' * empty}] $hp/$maxHp';
   }
 
-  void describe() {
-    print('$toString() | $hpBar');
+    void describe() {
+    print('${this.toString()} | $hpBar');
   }
 
   @override

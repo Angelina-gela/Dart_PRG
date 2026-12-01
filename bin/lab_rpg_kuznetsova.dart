@@ -1,5 +1,10 @@
-import 'package:lab_rpg_kuznetsova/lab_rpg_kuznetsova.dart' as lab_rpg_kuznetsova;
+import 'package:lab_rpg_kuznetsova/character.dart'; // Вот этот импорт был нужен
+import 'package:lab_rpg_kuznetsova/characters.dart';
+import 'package:lab_rpg_kuznetsova/battle.dart';
 
-void main(List<String> arguments) {
-  print('Hello world: ${lab_rpg_kuznetsova.calculate()}!');
+void main() {
+  Character player = Warrior(name: 'Артём');
+  Character enemy = Mage(name: 'Иван');
+
+  battle(player, enemy);
 }
